@@ -4,6 +4,7 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/indeng.svg)](https://pypi.org/project/indeng/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25493064.svg)](https://doi.org/10.5281/zenodo.25493064)
 
 Industrial engineering calculations in Python, checked against published worked examples.
 
@@ -99,7 +100,11 @@ https://1nkz-coder.github.io/indeng
 
 ## Citing
 
-If you use indeng in teaching or research, please cite it using the details in `CITATION.cff`.
+If you use indeng in teaching or research, please cite it:
+
+> Brakohiapa, A. K. (2026). *indeng: industrial engineering calculations in Python* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25493064
+
+The same details are in `CITATION.cff`.
 
 ## Licence
 
