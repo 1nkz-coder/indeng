@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use indeng in your work, please cite it as below."
+title: "indeng: industrial engineering calculations in Python"
+type: software
+authors:
+  - family-names: "Brakohiapa"
+    given-names: "Amoako Kofi"
+repository-code: "https://github.com/1nkz-coder/indeng"
+url: "https://1nkz-coder.github.io/indeng"
+license: MIT
+version: "0.1.0.dev0"
+keywords:
+  - industrial engineering
+  - work study
+  - time study
+  - work measurement
+  - work sampling
+  - learning curve

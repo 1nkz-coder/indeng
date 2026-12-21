@@ -1,0 +1,20 @@
+site_name: indeng
+site_description: Industrial engineering calculations in Python
+site_author: Brakohiapa Amoako Kofi
+repo_url: https://github.com/1nkz-coder/indeng
+theme:
+  name: material
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+nav:
+  - Home: index.md
+  - Work study: workstudy.md
+  - Validation: validation.md
+  - API reference: api.md
