@@ -2,10 +2,16 @@
 
 Industrial engineering calculations in Python, tested against published worked examples.
 
-The first module, [work study](workstudy.md), covers time study, rating, ILO allowances, work sampling, learning curves, synchronous machine servicing, wage incentive plans and flow process charts. Line balancing, facility layout, ergonomics and production planning are planned next.
-
 ```bash
 pip install indeng
 ```
 
-See [Validation](validation.md) for the published examples each function is checked against.
+| Guide | Covers |
+|---|---|
+| [Work study](workstudy.md) | time study, rating, ILO allowances, work sampling, learning curves, machines per operator, incentives, process charts |
+| [Line balancing](linebalancing.md) | LCR, Kilbridge and Wester, RPW, COMSOAL, exact balancing and line measures |
+| [Layout and location](layout.md) | from-to and REL charts, pairwise exchange, CRAFT, CORELAP, single-facility location |
+| [Ergonomics](ergonomics.md) | revised NIOSH lifting equation, RULA, REBA |
+| [Production planning](planning.md) | lot sizing, MRP, sequencing, Johnson's rule, aggregate planning |
+
+[Validation](validation.md) lists the published examples each function is checked against.

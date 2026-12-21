@@ -1,8 +1,8 @@
 {
   "title": "indeng: industrial engineering calculations in Python",
-  "description": "Python library for industrial engineering. The work study module covers stopwatch time study, Westinghouse rating, ILO allowances, work sampling, learning curves, synchronous machine servicing, wage incentive plans and flow process charts, tested against published textbook examples.",
+  "description": "Python library for industrial engineering: work study (time study, Westinghouse rating, ILO allowances, work sampling, learning curves, synchronous machine servicing, wage incentives, process charts), assembly line balancing (largest candidate rule, Kilbridge-Wester, ranked positional weight, COMSOAL, exact), facility layout (pairwise exchange, CRAFT, CORELAP) and location, ergonomics (revised NIOSH lifting equation, RULA, REBA) and production planning (lot sizing, MRP, sequencing, Johnson's rule, aggregate planning). Tested against published textbook and NIOSH examples.",
   "creators": [{"name": "Brakohiapa, Amoako Kofi"}],
   "license": "MIT",
   "upload_type": "software",
-  "keywords": ["industrial engineering", "work study", "time study", "work sampling", "learning curve", "python"]
+  "keywords": ["industrial engineering", "work study", "line balancing", "facility layout", "ergonomics", "NIOSH lifting equation", "MRP", "scheduling", "python"]
 }

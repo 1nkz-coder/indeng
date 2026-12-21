@@ -16,5 +16,9 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Work study: workstudy.md
+  - Line balancing: linebalancing.md
+  - Layout and location: layout.md
+  - Ergonomics: ergonomics.md
+  - Production planning: planning.md
   - Validation: validation.md
   - API reference: api.md

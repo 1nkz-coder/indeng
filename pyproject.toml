@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "indeng"
-version = "0.1.0.dev0"
-description = "Industrial engineering in Python: work study and work measurement, with line balancing, facility layout, ergonomics and production planning to follow."
+version = "1.0.0"
+description = "Industrial engineering in Python: work study, line balancing, facility layout and location, ergonomics (NIOSH, RULA, REBA) and production planning (lot sizing, MRP, scheduling, aggregate planning)."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -14,10 +14,12 @@ authors = [{ name = "Brakohiapa Amoako Kofi" }]
 maintainers = [{ name = "Brakohiapa Amoako Kofi" }]
 keywords = [
     "industrial engineering", "work study", "time study", "work measurement",
-    "work sampling", "learning curve", "standard time", "allowances", "operations management",
+    "work sampling", "learning curve", "line balancing", "facility layout", "CRAFT",
+    "NIOSH lifting equation", "RULA", "REBA", "MRP", "lot sizing", "scheduling",
+    "operations management",
 ]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Education",
     "Intended Audience :: Science/Research",
     "Intended Audience :: Manufacturing",

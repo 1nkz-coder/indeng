@@ -8,3 +8,13 @@
 ::: indeng.workstudy.machines
 ::: indeng.workstudy.incentives
 ::: indeng.workstudy.methods
+::: indeng.linebalancing
+::: indeng.layout
+::: indeng.location
+::: indeng.ergonomics.niosh
+::: indeng.ergonomics.rula
+::: indeng.ergonomics.reba
+::: indeng.planning.lotsizing
+::: indeng.planning.mrp
+::: indeng.planning.scheduling
+::: indeng.planning.aggregate
